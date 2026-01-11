@@ -8,9 +8,9 @@ export function Footer() {
                         alt="嘉明电化"
                         className="h-6 w-6 invert opacity-70"
                     />
-                    <span className="text-white/70 font-medium">杭州嘉明电化科技有限公司</span>
+                    <span className="text-white/70 font-medium">杭州加密量化科技有限公司</span>
                 </div>
-                <p>© {new Date().getFullYear()} Hangzhou Jiaming Dianhua Technology Co., Ltd. All rights reserved.</p>
+                <p>© {new Date().getFullYear()} Hangzhou Crypto Quant Technology Co., Ltd. All rights reserved.</p>
                 <p className="mt-2 text-sm">交易有风险，入市需谨慎。回测数据不代表未来收益。</p>
             </div>
         </footer>
