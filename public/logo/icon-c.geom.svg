@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 109 96">
+  <!-- 几何稿：圆角外框 + 柱状条 + 折线（不覆盖原稿，用于对比） -->
+  <defs>
+    <mask id="icon-c-cut" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="109" height="96" fill="white"/>
+      <!-- 柱状条（挖空） -->
+      <rect x="20.76" y="24.96" width="13.67" height="37.81" fill="black"/>
+      <rect x="41.91" y="56.58" width="12.39" height="23.07" fill="black"/>
+      <rect x="63.06" y="50.81" width="11.76" height="29.05" fill="black"/>
+      <rect x="80.16" y="11.72" width="13.67" height="68.14" fill="black"/>
+      <!-- 折线（挖空） -->
+      <path d="M 10.08 79.33 L 33.58 68.86 L 33.79 61.06 L 48.75 47.71 L 51.53 47.07 L 61.14 52.73 L 79.94 36.50" stroke="black" stroke-width="5.66" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+    </mask>
+  </defs>
+
+  <rect x="2.81" y="1.89" width="104.05" height="92.07" rx="9.20" ry="9.20" fill="currentColor" mask="url(#icon-c-cut)"/>
+</svg>

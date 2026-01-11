@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 201 175">
+  <!-- 几何稿：柱状条 + 折线箭头（不覆盖原稿，用于对比） -->
+  <defs>
+    <mask id="icon-b-cut" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="201" height="175" fill="white"/>
+      <!-- 折线（从原图白色线条中心线提取） -->
+      <path d="M 26.64 146.37 L 68.61 100.40 L 82.34 93.55 L 83.95 107.26 L 92.83 103.63 L 125.12 113.31 L 188.08 60.08" stroke="black" stroke-width="7.26" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+      <!-- 箭头（折线末端） -->
+      <path d="M 188.08 60.08 L 180.62 72.94 L 174.16 65.30 Z" fill="black"/>
+    </mask>
+  </defs>
+
+  <g fill="currentColor" mask="url(#icon-b-cut)">
+    <rect x="26.64" y="55.65" width="32.29" height="119.35"/>
+    <rect x="68.61" y="86.29" width="33.91" height="88.71"/>
+    <rect x="125.12" y="55.65" width="33.90" height="119.35"/>
+    <rect x="167.10" y="0.00" width="33.90" height="175.00"/>
+  </g>
+</svg>
